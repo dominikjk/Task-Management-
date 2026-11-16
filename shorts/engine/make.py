@@ -11,6 +11,7 @@ def run(*cmd):
 
 ep_path = os.path.abspath(sys.argv[1]); final = '--final' in sys.argv
 ep = load(ep_path); py = sys.executable; E = lambda f: os.path.join(HERE, f)
+run(py, E('lint.py'), ep_path)
 run(py, E('voice.py'), ep_path, *[a for a in sys.argv[2:] if a in ('--force', '--confirm-paid')])
 run(py, E('timeline.py'), ep_path)
 run(py, E('audio.py'), ep_path)
