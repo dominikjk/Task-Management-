@@ -1,0 +1,154 @@
+{
+ "slug": "CHANGE-ME",
+ "format": "checklist",
+ "subject": {
+  "name": "SUBJECT",
+  "logo": "logo.png"
+ },
+ "title": [
+  [
+   "BEFORE",
+   "before"
+  ],
+  [
+   "YOU",
+   "you"
+  ],
+  [
+   "PLAY",
+   "play",
+   "G"
+  ]
+ ],
+ "voice": {
+  "engine": "kokoro",
+  "voice": "am_fenrir",
+  "speed": 1.12,
+  "pause": 0.22,
+  "say": {
+   "GTA 6": "G T A six",
+   "GTA 5": "G T A five",
+   "GTA": "G T A",
+   "CCTV": "C C T V"
+  },
+  "fix": {},
+  "prompt": "names the transcriber should spell right"
+ },
+ "script": [
+  {
+   "type": "hook",
+   "text": "Do these five things before you play SUBJECT."
+  },
+  {
+   "type": "item",
+   "label": "Label 1",
+   "icon": "🎯",
+   "text": "Number one, label. What to do, in one sentence. Exactly how, with the real number or setting. What you lose if you skip it."
+  },
+  {
+   "type": "item",
+   "label": "Label 2",
+   "icon": "🎯",
+   "text": "Number two, label. What to do, in one sentence. Exactly how, with the real number or setting. What you lose if you skip it."
+  },
+  {
+   "type": "item",
+   "label": "Label 3",
+   "icon": "🎯",
+   "text": "Number three, label. What to do, in one sentence. Exactly how, with the real number or setting. What you lose if you skip it."
+  },
+  {
+   "type": "item",
+   "label": "Label 4",
+   "icon": "🎯",
+   "text": "Number four, label. What to do, in one sentence. Exactly how, with the real number or setting. What you lose if you skip it."
+  },
+  {
+   "type": "item",
+   "label": "Label 5",
+   "icon": "🎯",
+   "text": "Number five, label. What to do, in one sentence. Exactly how, with the real number or setting. What you lose if you skip it."
+  },
+  {
+   "type": "ask",
+   "text": "So which one had you forgotten?"
+  },
+  {
+   "type": "loop",
+   "text": "And in case you missed it,"
+  }
+ ],
+ "keywords": {
+  "good": [
+   "one exciting word per phrase"
+  ],
+  "bad": [
+   "one bad or impossible word per phrase"
+  ]
+ },
+ "mocks": [
+  {
+   "kind": "counter",
+   "in": 1,
+   "at": "phrase the claim starts on",
+   "small": "SMALL LABEL",
+   "to": 600000,
+   "label": "BIG LABEL"
+  }
+ ],
+ "cover": {
+  "clip": "clip_id",
+  "cx": 0.5,
+  "lines": [
+   [
+    "LINE ONE",
+    "W"
+   ],
+   [
+    "KEY WORD",
+    "G"
+   ]
+  ],
+  "kicker": "SHORT PAYOFF"
+ },
+ "footage": {
+  "face_y": 0.31,
+  "clips": {
+   "clip_id": {
+    "file": "media/your_file.mp4",
+    "in": 12.3,
+    "fy": 0.3
+   }
+  },
+  "pools": {
+   "hook": [
+    [
+     "clip_id",
+     0.5,
+     1.0
+    ]
+   ],
+   "1": [
+    [
+     "clip_id",
+     0.5,
+     1.0
+    ]
+   ],
+   "outro": [
+    [
+     "clip_id",
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  "pins": {
+   "phrase the shot must show": [
+    "clip_id",
+    0.5,
+    1.0
+   ]
+  }
+ }
+}

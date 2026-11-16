@@ -1,0 +1,9 @@
+{
+ "name": "6ixstarheat",
+ "accent": "#FC3C88",
+ "glow": "#3FE8F0",
+ "bad": "#FF2E2E",
+ "warn": "#FFD21E",
+ "watermark": "brand/watermark.png",
+ "wordmark": "brand/wordmark.png"
+}
