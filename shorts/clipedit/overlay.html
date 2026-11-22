@@ -4,10 +4,10 @@
 body{font-family:'Montserrat';font-weight:900;font-style:italic;text-transform:uppercase;color:#fff;position:relative}
 .t{paint-order:stroke fill;-webkit-text-stroke:14px #000;text-shadow:0 6px 18px rgba(0,0,0,.6)}
 .emo{font-family:'Noto Color Emoji';font-style:normal;-webkit-text-stroke:0}
-#hook{position:absolute;left:0;right:0;top:210px;text-align:center;font-size:94px;line-height:1.02}
+#hook{position:absolute;left:0;right:0;top:300px;text-align:center;font-size:94px;line-height:1.02}
 #hook div{display:table;margin:0 auto;white-space:nowrap}
 #hook .p{color:var(--g)}
-#wm{position:absolute;left:50%;top:440px;width:300px;margin-left:-150px;opacity:.85;filter:drop-shadow(0 3px 8px rgba(0,0,0,.7))}
+#wm{position:absolute;left:50%;top:520px;width:300px;margin-left:-150px;opacity:.85;filter:drop-shadow(0 3px 8px rgba(0,0,0,.7))}
 #mid{position:absolute;left:0;right:0;top:1180px;text-align:center;font-size:84px}
 #mid span{display:inline-block}
 #tag{position:absolute;left:60px;top:560px;background:var(--g);color:#000;font-size:44px;padding:10px 26px;border-radius:16px;transform:rotate(-3deg);box-shadow:0 0 24px color-mix(in srgb,var(--c) 50%,transparent)}
@@ -19,7 +19,7 @@ body{font-family:'Montserrat';font-weight:900;font-style:italic;text-transform:u
 <script>
 const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
 function pop(dt){ if(dt<0) return [0,.92]; const p=clamp(dt/.15); return [clamp(dt/.06), p<.6 ? .9+.18*(p/.6) : 1.08-.08*((p-.6)/.4)]; }
-let S=null; window.setS=s=>{S=s; document.getElementById('credit').textContent=s.credit||''; for(const d of document.querySelectorAll('#hook div')){ let fs=94; d.style.fontSize=fs+'px'; while(d.offsetWidth>990&&fs>50){fs-=2; d.style.fontSize=fs+'px';} } };
+let S=null; window.setS=s=>{S=s; document.getElementById('credit').textContent=s.credit||''; for(const d of document.querySelectorAll('#hook div')){ let fs=94; d.style.fontSize=fs+'px'; while(d.offsetWidth>820&&fs>44){fs-=2; d.style.fontSize=fs+'px';} } };
 window.render=t=>{
   const fl=S.flashes.find(f=>t>=f&&t<f+.12); document.getElementById('flash').style.opacity=fl!==undefined?.55*(1-(t-fl)/.12):0;
   const m=S.mid.find(m=>t>=m.t0&&t<m.t1), el=document.getElementById('mid');

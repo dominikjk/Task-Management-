@@ -8,14 +8,14 @@ body{font-family:'Montserrat';font-weight:900;font-style:italic;text-transform:u
 #hook{position:absolute;left:0;right:0;text-align:center;font-size:84px;line-height:1.02}
 #hook div{display:table;margin:0 auto;white-space:nowrap}
 #hook .p{color:var(--g)}
-#wm{position:absolute;right:28px;width:250px;opacity:.85;filter:drop-shadow(0 3px 8px rgba(0,0,0,.8))}
-#chip{position:absolute;left:28px;background:rgba(10,10,16,.85);border:2px solid var(--g);border-radius:30px;padding:8px 18px;font-size:26px;font-style:normal;font-weight:800;text-transform:none}
+#wm{position:absolute;right:130px;width:250px;opacity:.85;filter:drop-shadow(0 3px 8px rgba(0,0,0,.8))}
+#chip{position:absolute;left:130px;background:rgba(10,10,16,.85);border:2px solid var(--g);border-radius:30px;padding:8px 18px;font-size:26px;font-style:normal;font-weight:800;text-transform:none}
 #chip b{color:var(--g)}
 #live{display:inline-block;background:#e02b2b;color:#fff;border-radius:8px;padding:0 8px;margin-right:8px;font-weight:900}
 #mid{position:absolute;left:0;right:0;text-align:center;font-size:80px}
 #mid span{display:inline-block}
 #flash{position:absolute;left:0;right:0;bottom:0;background:#fff}
-#credit{position:absolute;left:28px;font-size:26px;font-style:normal;font-weight:800;text-transform:none;opacity:.85;paint-order:stroke fill;-webkit-text-stroke:6px #000}
+#credit{position:absolute;left:130px;font-size:26px;font-style:normal;font-weight:800;text-transform:none;opacity:.85;paint-order:stroke fill;-webkit-text-stroke:6px #000}
 </style></head><body><div id="flash"></div><div id="seam"></div>
 <div id="chip"><span id="live">LIVE</span><b id="who"></b></div><img id="wm" src="../brand/watermark.png">
 <div id="hook" class="t"></div><div id="mid" class="t"></div><div id="credit"></div>
@@ -26,12 +26,12 @@ let S=null;
 window.setS=s=>{S=s; const L=s.layout;
   $('seam').style.top=(L.split-4)+'px'; $('flash').style.top=L.split+'px';
   $('hook').innerHTML=s.hook.map(l=>`<div>${l}</div>`).join(''); $('hook').style.top=(L.split-L.hookUp)+'px';
-  for(const d of document.querySelectorAll('#hook div')){ let fs=84; d.style.fontSize=fs+'px'; while(d.offsetWidth>1000&&fs>48){fs-=2; d.style.fontSize=fs+'px';} }
+  for(const d of document.querySelectorAll('#hook div')){ let fs=84; d.style.fontSize=fs+'px'; while(d.offsetWidth>820&&fs>44){fs-=2; d.style.fontSize=fs+'px';} }
   $('who').textContent=s.who; $('chip').style.top=L.chipY+'px'; $('wm').style.top=L.wmY+'px';
   $('credit').textContent=s.credit; $('credit').style.top=L.creditY+'px'; $('mid').style.top=L.midY+'px'; };
 window.render=t=>{
   const fl=S.flashes.find(f=>t>=f&&t<f+.1); $('flash').style.opacity=fl!==undefined?.45*(1-(t-fl)/.1):0;
   const m=S.mid.find(m=>t>=m.t0&&t<m.t1);
-  if(m){ const [o,s]=pop(t-m.t0); $('mid').innerHTML=`<span style="opacity:${o};transform:scale(${s}) rotate(${Math.sin(t*9)*2}deg)">${m.html}</span>`; const sp=$('mid').firstChild; let fs=80; $('mid').style.fontSize=fs+'px'; while(sp.offsetWidth>960&&fs>48){fs-=2; $('mid').style.fontSize=fs+'px';} } else $('mid').innerHTML='';
+  if(m){ const [o,s]=pop(t-m.t0); $('mid').innerHTML=`<span style="opacity:${o};transform:scale(${s}) rotate(${Math.sin(t*9)*2}deg)">${m.html}</span>`; const sp=$('mid').firstChild; let fs=80; $('mid').style.fontSize=fs+'px'; while(sp.offsetWidth>820&&fs>44){fs-=2; $('mid').style.fontSize=fs+'px';} } else $('mid').innerHTML='';
   const [o,s]=pop(t+.25); $('hook').style.transform=`scale(${s})`; };
 </script></body></html>

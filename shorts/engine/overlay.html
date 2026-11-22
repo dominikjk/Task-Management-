@@ -9,9 +9,9 @@ body{font-family:'Montserrat',sans-serif;font-weight:900;font-style:italic;text-
 .t{paint-order:stroke fill;-webkit-text-stroke:12px #000;text-shadow:0 6px 18px rgba(0,0,0,.55)}
 .emo{font-family:'Noto Color Emoji';font-style:normal;-webkit-text-stroke:0}
 #flash{position:absolute;inset:0;background:var(--g);opacity:0}
-#top{position:absolute;left:0;right:0;top:86px;text-align:center}
-#logo{width:367px;max-height:290px;object-fit:contain;display:block;margin:0 auto;filter:drop-shadow(0 6px 14px rgba(0,0,0,.6))}
-#title{margin-top:14px;font-size:64px;line-height:1.04;padding:0 50px}
+#top{position:absolute;left:0;right:0;top:200px;text-align:center}
+#logo{width:300px;max-height:230px;object-fit:contain;display:block;margin:0 auto;filter:drop-shadow(0 6px 14px rgba(0,0,0,.6))}
+#title{margin-top:14px;font-size:64px;line-height:1.04;padding:0 130px}
 #title span{display:inline-block;margin:0 9px;opacity:0}
 #hdr{margin-top:12px;text-align:center;opacity:0}
 #hdr .row{font-size:66px;line-height:1.04;display:table;margin:0 auto;white-space:nowrap;max-width:1000px}
@@ -139,7 +139,7 @@ function render(t){
     if(h){ const [o,s]=pop((t-h.t0)*.75); hdr.style.opacity=o; hdr.style.transform=`scale(${s})`;
       $('hp').textContent=h.prefix; $('hp').className=h.tone; $('hl').textContent=h.label; $('hi').textContent=h.icon;
       const row=hdr.querySelector('.row'); row.classList.add('ln'); row.style.whiteSpace='nowrap'; row.style.fontSize='66px';
-      if(row.scrollWidth>1000*66/50){ row.style.whiteSpace='normal'; row.style.fontSize='56px'; } else fit(row,66,1000); }
+      if(row.scrollWidth>840*66/50){ row.style.whiteSpace='normal'; row.style.fontSize='56px'; } else fit(row,66,840); }
   }
   // pink flash on each item change
   const hf=TL.headers.concat([{t0:TL.ask}]).find(h=>t>=h.t0&&t<h.t0+.14);
@@ -160,7 +160,7 @@ function render(t){
   const vis=g.words.filter(w=>t>=w.t), newest=vis[vis.length-1];
   const sw=w=>`<span class="${w.c}" style="${t<w.t?'visibility:hidden':w===newest?`transform:scale(${1+.07*Math.max(0,1-(t-w.t)/.1)})`:''}">${w.w}</span>`;
   cap.innerHTML=`<span class="ln">${g.words.slice(0,g.split).map(sw).join('')}</span><span class="ln">${g.words.slice(g.split).map(sw).join('')}</span>`;
-  fit(cap,92,1000);
+  fit(cap,92,840);
 }
 window.setTL=x=>{ TL=x; const b=x.brand, s=document.documentElement.style;
   s.setProperty('--g',b.accent); s.setProperty('--c',b.glow); s.setProperty('--r',b.bad); s.setProperty('--y',b.warn);

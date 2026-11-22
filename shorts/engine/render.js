@@ -13,8 +13,8 @@ fs.mkdirSync(out, { recursive: true });
   async function worker() {
     const p = await b.newPage({ viewport: { width: 1080, height: 1920 }, deviceScaleFactor: scale });
     await p.goto('file://' + path.resolve(__dirname, 'overlay.html'));
-    await p.evaluate(tl => window.setTL(tl), TL);
-    await p.evaluate(() => document.fonts.ready); await p.waitForTimeout(400);
+    await p.evaluate(async () => { await document.fonts.load('italic 900 80px Montserrat'); await document.fonts.load('80px "Noto Color Emoji"', '💀'); await document.fonts.ready; });
+    await p.evaluate(tl => window.setTL(tl), TL); await p.waitForTimeout(400);
     while (next < frames.length) {
       const f = frames[next++];
       await p.evaluate(t => window.render(t), f / fps);
