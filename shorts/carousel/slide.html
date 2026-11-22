@@ -1,0 +1,91 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="../fonts/fonts.css">
+<style>
+:root{--g:#FC3C88;--c:#3FE8F0;--bg:#0b0b12}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1350px;overflow:hidden;background:var(--bg)}
+body{font-family:'Montserrat',sans-serif;color:#fff;position:relative}
+#bg{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover}
+#shade{position:absolute;inset:0}
+.it{font-weight:900;font-style:italic;text-transform:uppercase}
+.st{paint-order:stroke fill;-webkit-text-stroke:8px #000}
+.emo{font-family:'Noto Color Emoji';font-style:normal}
+#prog{position:absolute;left:60px;right:60px;top:44px;display:flex;gap:10px}
+#prog i{flex:1;height:8px;border-radius:4px;background:rgba(255,255,255,.3)}
+#prog i.on{background:var(--g);box-shadow:0 0 12px color-mix(in srgb,var(--g) 70%,transparent)}
+#pill{position:absolute;left:60px;top:84px;background:rgba(8,8,14,.82);border:2px solid var(--g);border-radius:40px;padding:12px 26px;font-size:28px;letter-spacing:1px}
+#count{position:absolute;right:60px;top:84px;font-size:30px;color:#fff;background:rgba(8,8,14,.82);border-radius:40px;padding:14px 24px}
+#count b{color:var(--g)}
+#tips{position:absolute;left:60px;right:60px;bottom:150px;display:flex;flex-direction:column;gap:26px}
+.tip{background:rgba(14,14,22,.90);border-radius:30px;padding:34px 40px 36px 40px;border:2px solid rgba(255,255,255,.08);position:relative;overflow:hidden;
+  box-shadow:0 18px 40px rgba(0,0,0,.5),0 0 26px color-mix(in srgb,var(--c) 22%,transparent)}
+.tip:before{content:'';position:absolute;left:0;top:0;bottom:0;width:10px;background:var(--g)}
+.head{display:flex;align-items:baseline;gap:22px}
+.num{font-size:84px;line-height:.9;color:var(--g)}
+.ttl{font-size:52px;line-height:1.02}
+.how{margin-top:18px;font-weight:600;font-size:34px;line-height:1.5;color:#e6e8ee}
+.how b{font-weight:800;color:#fff}
+.chip{display:inline-flex;align-items:center;gap:8px;background:#fff;color:#0b0b12;border-radius:14px;padding:0 14px;height:48px;font-weight:900;font-size:28px;vertical-align:middle;margin:0 2px;box-shadow:0 3px 0 #9aa0ad}
+.chip .ps{font-size:30px;line-height:1}
+.chip .sl{color:#9aa0ad;font-weight:700}
+.chip .xb{font-weight:900}
+.tri .ps{color:#16a085}.cir .ps{color:#e0304a}.crs .ps{color:#3b6fe0}.sqr .ps{color:#d0479a}
+.xy{color:#c99a00}.xb-b{color:#d0303d}.xa{color:#2e9d3e}.xx{color:#2f69d6}
+#foot{position:absolute;left:60px;right:60px;bottom:52px;display:flex;align-items:center;justify-content:space-between;border-top:2px solid rgba(255,255,255,.15);padding-top:26px}
+#wm{height:40px}
+#save{font-size:30px;color:var(--g);display:flex;align-items:center;gap:12px}
+/* cover */
+#cover{position:absolute;left:60px;right:60px;bottom:170px}
+#cover .kick{display:inline-block;background:var(--g);color:#000;font-size:34px;padding:8px 22px;border-radius:12px;transform:rotate(-2deg);margin-bottom:24px}
+#cover h1{font-size:132px;line-height:.94}
+#cover h1 span{color:var(--g)}
+#cover p{margin-top:26px;font-weight:700;font-size:38px;line-height:1.35;color:#eef}
+#cover .swipe{margin-top:34px;display:inline-flex;align-items:center;gap:16px;border:3px solid #fff;border-radius:50px;padding:14px 30px;font-size:32px}
+#logo{position:absolute;left:60px;top:90px;width:230px;filter:drop-shadow(0 6px 14px rgba(0,0,0,.7))}
+/* outro */
+#out{position:absolute;left:60px;right:60px;top:170px}
+#out h2{font-size:96px;line-height:.95}
+#out h2 span{color:var(--g)}
+#out .sub{margin-top:20px;font-weight:700;font-size:38px;color:#eef}
+#grid{margin-top:44px;display:grid;grid-template-columns:1fr 1fr;gap:18px}
+#grid div{background:rgba(14,14,22,.9);border-radius:20px;padding:20px 24px;display:flex;gap:18px;align-items:center;font-size:29px;border:2px solid rgba(255,255,255,.08)}
+#grid b{color:var(--g);font-size:40px;min-width:54px}
+#follow{margin-top:36px;text-align:center;font-size:34px;white-space:nowrap}
+#follow span{color:var(--g)}
+</style></head>
+<body><img id="bg"><div id="shade"></div><div id="root"></div>
+<script>
+const BTN={
+ tri:['tri','△','Y','xy'], cir:['cir','○','B','xb-b'], crs:['crs','✕','A','xa'], sqr:['sqr','□','X','xx'],
+ L3:['','L3','LS',''], R3:['','R3','RS',''], R1:['','R1','RB',''], R2:['','R2','RT',''], L2:['','L2','LT',''],
+ opt:['','OPTIONS','MENU',''], ddn:['','D-PAD ↓','',''], dlt:['','D-PAD ←','',''], dup:['','D-PAD ↑','',''], drt:['','D-PAD →','','']};
+const chip=k=>{const [c,ps,xb,xc]=BTN[k]; return `<span class="chip ${c}"><span class="ps">${ps}</span>${xb?`<span class="sl">/</span><span class="xb ${xc}">${xb}</span>`:''}</span>`};
+const fmt=s=>s.replace(/\{(\w+)\}/g,(_,k)=>chip(k)).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>');
+const $=id=>document.getElementById(id);
+window.setup=(P,S,i,n)=>{
+  const s=document.documentElement.style; s.setProperty('--g',P.brand.accent); s.setProperty('--c',P.brand.glow);
+  $('bg').src=S.bg; $('bg').style.objectPosition=S.pos||'50% 30%';
+  const top=S.kind==='tips'?'#0b0b1200 0%,#0b0b1200 18%,#0b0b12cc 42%,#0b0b12 58%':'#0b0b1288 0%,#0b0b1200 22%,#0b0b1200 38%,#0b0b12dd 62%,#0b0b12 80%';
+  $('shade').style.background=`linear-gradient(180deg,${top}),linear-gradient(180deg,#0008 0%,#0000 14%)`;
+  const prog=`<div id="prog">${Array.from({length:n},(_,k)=>`<i class="${k<=i?'on':''}"></i>`).join('')}</div>`;
+  const foot=`<div id="foot"><img id="wm" src="${P.wordmark}"><div id="save" class="it">${P.save} <svg width="26" height="32" viewBox="0 0 26 32"><path d="M3 2h20v28l-10-7-10 7z" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round"/></svg></div></div>`;
+  let body='';
+  if(S.kind==='cover'){
+    body=`<img id="logo" src="${P.logo}"><div id="cover"><div class="kick it">${S.kicker}</div>
+      <h1 class="it st">${S.title.map(l=>`<div class="hl" style="white-space:nowrap">${l[1]?`<span>${l[0]}</span>`:l[0]}</div>`).join('')}</h1>
+      <p>${S.sub}</p><div class="swipe it">${S.swipe} →</div></div>`;
+  } else if(S.kind==='tips'){
+    body=`<div id="pill" class="it">${P.series}</div><div id="count" class="it"><b>${String(i+1).padStart(2,'0')}</b> / ${String(n).padStart(2,'0')}</div>
+      <div id="tips">${S.tips.map(t=>`<div class="tip"><div class="head it"><span class="num">${String(t.n).padStart(2,'0')}</span><span class="ttl">${t.title}</span></div><div class="how">${fmt(t.how)}</div></div>`).join('')}</div>`;
+  } else {
+    body=`<div id="pill" class="it">${P.series}</div><div id="count" class="it"><b>${String(i+1).padStart(2,'0')}</b> / ${String(n).padStart(2,'0')}</div>
+      <div id="out"><h2 class="it st">${S.title.map(l=>l[1]?`<span>${l[0]}</span>`:l[0]).join('<br>')}</h2><div class="sub">${S.sub}</div>
+      <div id="grid">${P.slides.filter(x=>x.kind==='tips').flatMap(x=>x.tips).map(t=>`<div class="it"><b>${String(t.n).padStart(2,'0')}</b>${t.short||t.title}</div>`).join('')}</div>
+      <div id="follow" class="it">${S.follow}</div></div>`;
+  }
+  $('root').innerHTML=prog+body+foot;
+};
+window.fit=()=>{ for(const d of document.querySelectorAll('.hl')){ d.style.display='table'; let fs=132; while(d.offsetWidth>960&&fs>70){fs-=2;d.style.fontSize=fs+'px';} } for(const el of document.querySelectorAll('.ttl')){ let fs=52; while(el.scrollWidth>el.clientWidth+1&&fs>36){fs-=2;el.style.fontSize=fs+'px';} }
+  const tips=document.getElementById('tips'); if(tips){ let fs=34; while(tips.getBoundingClientRect().top<200&&fs>26){fs-=1; tips.querySelectorAll('.how').forEach(h=>h.style.fontSize=fs+'px');} } };
+</script></body></html>

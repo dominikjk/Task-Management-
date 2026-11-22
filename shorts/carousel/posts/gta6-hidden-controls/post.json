@@ -1,0 +1,142 @@
+{
+ "slug": "gta6-hidden-controls",
+ "series": "GTA VI · HIDDEN CONTROLS",
+ "save": "SAVE FOR LATER",
+ "logo": "episodes/gta6-vs-gta5/logo.png",
+ "slides": [
+  {
+   "kind": "cover",
+   "bg": "media/rockstar_site/ULTIMATE_EDITION_GROTTI_CHEETAH_02.0rkrlsu_dg~ww.jpg",
+   "pos": "60% 50%",
+   "kicker": "PS5 + XBOX · FREE TIPS",
+   "title": [
+    [
+     "10 CONTROLS"
+    ],
+    [
+     "GTA 6",
+     1
+    ],
+    [
+     "NEVER TELLS YOU"
+    ]
+   ],
+   "sub": "Auto-drive, door hits, car flips and 7 more you'll use every session.",
+   "swipe": "SWIPE FOR ALL 10"
+  },
+  {
+   "kind": "tips",
+   "bg": "media/rockstar_site/ULTIMATE_EDITION_GROTTI_CHEETAH_04.0caq_y0_f1rvt.jpg",
+   "pos": "40% 40%",
+   "tips": [
+    {
+     "n": 1,
+     "title": "LET THE CAR DRIVE ITSELF",
+     "short": "AUTO-DRIVE",
+     "how": "Set a waypoint and get moving. Hold {ddn}, press {opt} for cinematic view, then hold {cir}. **{R2} / {L2} change the speed.**"
+    },
+    {
+     "n": 2,
+     "title": "HIT PEOPLE WITH YOUR DOOR",
+     "short": "DOOR HIT",
+     "how": "Tap {sqr} while driving to swing your door into whoever's beside you. **On a bike, it's a kick.**"
+    }
+   ]
+  },
+  {
+   "kind": "tips",
+   "bg": "media/rockstar_site/ULTIMATE_EDITION_VAPID_BUGGY_01.0jxfiql~371ik.jpg",
+   "pos": "50% 40%",
+   "tips": [
+    {
+     "n": 3,
+     "title": "FLIP A CAR BACK OVER",
+     "short": "FLIP A CAR",
+     "how": "Stand at the side of the wreck, click {L3} to brace, then hold {sqr} to shove it back onto its wheels."
+    },
+    {
+     "n": 4,
+     "title": "LEAVE THE ENGINE RUNNING",
+     "short": "ENGINE ON",
+     "how": "Double-tap {tri} as you get out. **Do it at a standstill**: a moving car keeps rolling."
+    }
+   ]
+  },
+  {
+   "kind": "tips",
+   "bg": "media/rockstar_site/ULTIMATE_EDITION_RIDEOUT_CUSTOMS_03.0_n4oqh5f_ar4.jpg",
+   "pos": "50% 40%",
+   "tips": [
+    {
+     "n": 5,
+     "title": "DUCK FROM THE COPS",
+     "short": "DUCK IN CAR",
+     "how": "Hold {cir} while driving to drop behind the dashboard. **It's not {crs} like GTA 5 any more.**"
+    },
+    {
+     "n": 6,
+     "title": "SCAN A CAR BEFORE YOU STEAL IT",
+     "short": "SCAN FOR TRACKERS",
+     "how": "Hold {dup} for the WAiNK app, aim at a car and press {R1}. **It shows alarms and trackers.**"
+    }
+   ]
+  },
+  {
+   "kind": "tips",
+   "bg": "media/rockstar_site/ULTIMATE_EDITION_VICE_CITY_STYLE_01.0.u1gt~99yzks.jpg",
+   "pos": "45% 30%",
+   "tips": [
+    {
+     "n": 7,
+     "title": "SIT OR LEAN ANYWHERE",
+     "short": "SIT / LEAN",
+     "how": "Hold {cir} on foot. On sand or grass you sit; next to a wall you lean back on it."
+    },
+    {
+     "n": 8,
+     "title": "OPEN THE CAR MENU",
+     "short": "CAR MENU",
+     "how": "Hold {dlt} in any vehicle for windows, lights, hazards, radio and engine, picked with the right stick."
+    }
+   ]
+  },
+  {
+   "kind": "tips",
+   "bg": "media/rockstar_site/k4ak9okk485712.0cj_8hoskvfgy.jpg",
+   "pos": "50% 40%",
+   "tips": [
+    {
+     "n": 9,
+     "title": "DROP A WAYPOINT, NO MAP",
+     "short": "QUICK WAYPOINT",
+     "how": "Hold {ddn}, look at the spot you want and click {R3}. **No pause menu needed.**"
+    },
+    {
+     "n": 10,
+     "title": "SLOW TIME WITH FOCUS",
+     "short": "FOCUS",
+     "how": "Click {L3} + {R3} together to slow time, highlight items and pick out nearby sounds."
+    }
+   ]
+  },
+  {
+   "kind": "outro",
+   "bg": "media/rockstar_site/desktop.00.5pzu2sm-z4.jpg",
+   "pos": "50% 50%",
+   "title": [
+    [
+     "WHICH ONE"
+    ],
+    [
+     "DIDN'T YOU",
+     1
+    ],
+    [
+     "KNOW?"
+    ]
+   ],
+   "sub": "Drop the number in the comments 👇",
+   "follow": "Follow <span>@6ixstarheat</span> for daily GTA 6 tips"
+  }
+ ]
+}
