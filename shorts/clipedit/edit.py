@@ -1,5 +1,7 @@
 """Reframe the drawbridge clip to 9:16, add a slow-mo replay of the launch, brand overlay, sound hits, -14 LUFS."""
-import subprocess, json, os, numpy as np, soundfile as sf, scipy.signal as ss, pyloudnorm as pyln
+import subprocess, json, os, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from sr import sr_resize
 from PIL import Image
 SRC = os.environ['SRC']; OUT = os.environ['OUT']; OV = os.environ['OVDIR']; W = int(os.environ.get('W', 1080)); H = W * 16 // 9
 FPS = 30; SW, SH = 1080, 920
@@ -15,20 +17,21 @@ def cx_at(t):
     return keys[-1][1]
 # output timeline: (source time, zoom, cx override, cy) per output frame
 plan = []
-for f in range(int(L1 * FPS)): plan.append((f / FPS, 1.0, None, .5, 'a'))
+BASE = float(os.environ.get('BASE_ZOOM', 1.0))
+for f in range(int(L1 * FPS)): plan.append((f / FPS, BASE, None, .5, 'a'))
 REP = 0.45; nrep = int((L1 - L0) / REP * FPS)
-for k in range(nrep): plan.append((L0 + k * REP / FPS, 1.32, .50, .40, 'r'))
+for k in range(nrep): plan.append((L0 + k * REP / FPS, 1.32 * BASE, .50, .40, 'r'))
 if not os.environ.get('END_ON_REPLAY'):
-    for f in range(int(L1 * FPS), NS): plan.append((f / FPS, 1.0, None, .5, 'b'))
+    for f in range(int(L1 * FPS), NS): plan.append((f / FPS, BASE, None, .5, 'b'))
 t_launch = CUT; t_rep = L1; t_back = L1 + nrep / FPS; total = len(plan) / FPS
 cuts = [0, CUT, t_rep, t_back]
 spec = dict(flashes=[t_launch + .05, t_rep],
-            tag=[dict(t0=t_rep, t1=total + 1, html='REPLAY 0.5X')], credit='',
-            mid=[dict(t0=3.2, t1=CUT, html='WAIT FOR IT', wobble=1)])
+            tag=[], credit='',
+            mid=[])
 json.dump(dict(spec=spec, total=total, fps=FPS), open(os.path.join(OV, '..', 'spec.json'), 'w'))
 if os.environ.get('PLAN_ONLY'): print('plan', round(total, 2), 's'); raise SystemExit
 ff = subprocess.Popen(['ffmpeg', '-y', '-v', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
-                       '-i', os.environ['MIX'], '-c:v', 'libx264', '-preset', 'slow', '-crf', '17', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k',
+                       '-i', os.environ['MIX'], '-c:v', 'libx264', '-preset', 'slow', '-crf', '14', '-tune', 'film', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k',
                        '-shortest', '-movflags', '+faststart', OUT], stdin=subprocess.PIPE)
 for i, (ts, z, cxo, cy, seg) in enumerate(plan):
     t = i / FPS
@@ -39,7 +42,8 @@ for i, (ts, z, cxo, cy, seg) in enumerate(plan):
     wh = SH / zz; ww = wh * 9 / 16
     cx = (cxo if cxo is not None else cx_at(ts)) * SW
     x0 = min(max(cx - ww / 2, 0), SW - ww); y0 = min(max(cy * SH - wh / 2, 0), SH - wh)
-    im = fr.resize((W, H), Image.LANCZOS, box=(x0, y0, x0 + ww, y0 + wh))
+    im = sr_resize(fr, (x0, y0, x0 + ww, y0 + wh), (W, H)) if os.environ.get('SR') else fr.resize((W, H), Image.LANCZOS, box=(x0, y0, x0 + ww, y0 + wh))
+    if i % 30 == 0: print('frame', i, '/', len(plan), flush=True)
     op = os.path.join(OV, f'{i:05d}.png')
     if os.path.exists(op):
         o = Image.open(op); o = o.resize((W, H), Image.LANCZOS) if o.size != (W, H) else o; im.paste(o, (0, 0), o)
