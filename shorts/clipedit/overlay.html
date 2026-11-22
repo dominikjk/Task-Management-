@@ -14,12 +14,12 @@ body{font-family:'Montserrat';font-weight:900;font-style:italic;text-transform:u
 #flash{position:absolute;inset:0;background:#fff}
 #credit{position:absolute;left:40px;top:1475px;font-size:30px;font-style:normal;font-weight:800;text-transform:none;color:#fff;opacity:.8;paint-order:stroke fill;-webkit-text-stroke:6px #000}
 </style></head><body><div id="flash"></div>
-<div id="hook" class="t"><div>BEST GTA 6 CLIP</div><div><span class="p">YOU'LL SEE TODAY</span> <span class="emo">💀</span></div></div>
-<img id="wm" src="../brand/watermark.png"><div id="tag"></div><div id="mid" class="t"></div><div id="credit">🎥 clip via GameVerse</div>
+<div id="hook" class="t"><div>BEST GTA 6 CLIP</div><div><span class="p">YOU'LL SEE TODAY</span></div></div>
+<img id="wm" src="../brand/watermark.png"><div id="tag"></div><div id="mid" class="t"></div><div id="credit"></div>
 <script>
 const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
 function pop(dt){ if(dt<0) return [0,.92]; const p=clamp(dt/.15); return [clamp(dt/.06), p<.6 ? .9+.18*(p/.6) : 1.08-.08*((p-.6)/.4)]; }
-let S=null; window.setS=s=>{S=s; for(const d of document.querySelectorAll('#hook div')){ let fs=94; d.style.fontSize=fs+'px'; while(d.offsetWidth>990&&fs>50){fs-=2; d.style.fontSize=fs+'px';} } };
+let S=null; window.setS=s=>{S=s; document.getElementById('credit').textContent=s.credit||''; for(const d of document.querySelectorAll('#hook div')){ let fs=94; d.style.fontSize=fs+'px'; while(d.offsetWidth>990&&fs>50){fs-=2; d.style.fontSize=fs+'px';} } };
 window.render=t=>{
   const fl=S.flashes.find(f=>t>=f&&t<f+.12); document.getElementById('flash').style.opacity=fl!==undefined?.55*(1-(t-fl)/.12):0;
   const m=S.mid.find(m=>t>=m.t0&&t<m.t1), el=document.getElementById('mid');

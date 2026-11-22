@@ -18,14 +18,13 @@ plan = []
 for f in range(int(L1 * FPS)): plan.append((f / FPS, 1.0, None, .5, 'a'))
 REP = 0.45; nrep = int((L1 - L0) / REP * FPS)
 for k in range(nrep): plan.append((L0 + k * REP / FPS, 1.32, .50, .40, 'r'))
-for f in range(int(L1 * FPS), NS): plan.append((f / FPS, 1.0, None, .5, 'b'))
+if not os.environ.get('END_ON_REPLAY'):
+    for f in range(int(L1 * FPS), NS): plan.append((f / FPS, 1.0, None, .5, 'b'))
 t_launch = CUT; t_rep = L1; t_back = L1 + nrep / FPS; total = len(plan) / FPS
 cuts = [0, CUT, t_rep, t_back]
 spec = dict(flashes=[t_launch + .05, t_rep],
-            tag=[dict(t0=t_rep, t1=t_back, html='REPLAY 0.5X 🔁')],
-            mid=[dict(t0=3.2, t1=CUT, html='WAIT FOR IT <span class="emo">⏳</span>', wobble=1),
-                 dict(t0=t_launch + .1, t1=t_rep, html='<span class="emo">💀💀💀</span>'),
-                 dict(t0=t_back + .9, t1=total + 1, html='HER REACTION <span class="emo">😭</span>')])
+            tag=[dict(t0=t_rep, t1=total + 1, html='REPLAY 0.5X')], credit='',
+            mid=[dict(t0=3.2, t1=CUT, html='WAIT FOR IT', wobble=1)])
 json.dump(dict(spec=spec, total=total, fps=FPS), open(os.path.join(OV, '..', 'spec.json'), 'w'))
 if os.environ.get('PLAN_ONLY'): print('plan', round(total, 2), 's'); raise SystemExit
 ff = subprocess.Popen(['ffmpeg', '-y', '-v', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
