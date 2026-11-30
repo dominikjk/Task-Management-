@@ -1,10 +1,194 @@
-[{"bg":"s72","html":"<div class='k'>Out now · PS5 &amp; Xbox Series X|S</div><div class='it big'><span class='p'>117</span> FIXES</div><div class='it sub'>in GTA 6's biggest patch yet</div><div class='meta'>Update 1.003.000 · 30 November<br>1.18 GB on PS5 · 2.34 GB on Xbox</div><div class='cta'>Everything that changed <span>→</span></div>"},
-{"bg":"s75","k":"Story & missions","t":"Story unstuck","r":[["All chapters","A big batch of progress blockers fixed"],["Side missions","Optional missions no longer get stuck"],["'Catering Truck'","Showing up twice? Reboot after updating"],["'Missing Tourists'","Character switching works again (Ch. 3)"]]},
-{"bg":"s17","k":"Stability","t":"Fewer crashes","r":[["Crashes","A significant number of crashes fixed"],["Black screens","No more getting stuck on black"],["Autosave","False 'unable to autosave' warning fixed"],["Audio","Missing or out-of-sync audio fixed"]]},
-{"bg":"s35","k":"Glitches & bugs","t":"Glitches patched","r":[["Xbox Quick Resume","Framerate bug fixed: the 60fps trick is gone"],["First person","No longer stuck in it after using the phone"],["GPS","No more early turn calls or wrong destinations"],["Weather","No longer stuck or changing too fast"]]},
-{"bg":"s28","k":"Your cash","t":"Money & stores","r":[["BuckMe","Blocked interest payments fixed"],["Weapons","Buying and pricing issues fixed"],["Wardrobe","Owned clothes stop vanishing"],["Ultimate Edition","Missing store items now show up"]]},
-{"bg":"s60","k":"Wanted system","t":"Cops & heat","r":[["Wanted level","No more stars with zero witnesses"],["CCTV & alarms","Destroying them works properly"],["Pay 'n' Spray","Available again, no getting kicked out"],["Impound lots","Alarms go off when you break in"]]},
-{"bg":"s31","k":"Activities & combat","t":"Gameplay fixes","r":[["Stunt jumps","The all-jumps reward now unlocks"],["Scuba","Oxygen bug fixed"],["Custom guns","You can take them into missions"],["Long shots","Long-range hits do damage again"]]},
-{"bg":"s77","k":"Partner fixes","t":"Jason & Lucia","r":[["Swaps","No more blocked swaps or dying on swap"],["Handing guns","Passing weapons works properly"],["Partner AI","Takes cover and fights back"],["Lucia's clothes","Jason stops losing her bag"]]},
-{"bg":"s37","k":"Bonus","t":"Weirdest fixes","r":[["Sweaty forever","You stop sweating now"],["Kayak NPCs","No more fleeing at crazy speeds"],["Fish","No longer floating in the air"],["Whistling","Enemies hear it again"]]},
-{"bg":"s73","html":"<h1 class='it' style='font-size:130px'>Which fix<br>matters most<br><span class='p'>to you?</span></h1><div class='meta'>Tell us in the comments</div><div class='cta' style='font-size:38px'>Follow for more GTA 6 news,<br>clips &amp; updates</div><div class='meta' style='font-size:26px;color:#8a8f9c'>Source: Rockstar Games patch notes, 30 Nov 2026</div><img src='../brand/wordmark.png' style='width:470px;margin-top:30px'>"}]
+[
+ {
+  "bg": "s72",
+  "html": "<div class='k'>Out now · PS5 &amp; Xbox Series X|S</div><div class='it big' style='font-size:190px'><span class='p'>NEW</span><br>UPDATE</div><div class='it sub'>GTA 6 patch 1.003 is here</div><div class='meta'>Update 1.003.000 · 30 November<br>1.18 GB on PS5 · 2.34 GB on Xbox</div><div class='cta'>Everything that changed <span>→</span></div>"
+ },
+ {
+  "bg": "s75",
+  "k": "Story & missions",
+  "t": "Story unstuck",
+  "r": [
+   [
+    "All chapters",
+    "A big batch of progress blockers fixed"
+   ],
+   [
+    "Side missions",
+    "Optional missions no longer get stuck"
+   ],
+   [
+    "'Catering Truck'",
+    "Showing up twice? Reboot after updating"
+   ],
+   [
+    "'Missing Tourists'",
+    "Character switching works again (Ch. 3)"
+   ]
+  ]
+ },
+ {
+  "bg": "s17",
+  "k": "Stability",
+  "t": "Fewer crashes",
+  "r": [
+   [
+    "Crashes",
+    "A significant number of crashes fixed"
+   ],
+   [
+    "Black screens",
+    "No more getting stuck on black"
+   ],
+   [
+    "Autosave",
+    "False 'unable to autosave' warning fixed"
+   ],
+   [
+    "Audio",
+    "Missing or out-of-sync audio fixed"
+   ]
+  ]
+ },
+ {
+  "bg": "s35",
+  "k": "Glitches & bugs",
+  "t": "Glitches patched",
+  "r": [
+   [
+    "Xbox Quick Resume",
+    "Framerate bug fixed: the 60fps trick is gone"
+   ],
+   [
+    "First person",
+    "No longer stuck in it after using the phone"
+   ],
+   [
+    "GPS",
+    "No more early turn calls or wrong destinations"
+   ],
+   [
+    "Weather",
+    "No longer stuck or changing too fast"
+   ]
+  ]
+ },
+ {
+  "bg": "s28",
+  "k": "Your cash",
+  "t": "Money & stores",
+  "r": [
+   [
+    "BuckMe",
+    "Blocked interest payments fixed"
+   ],
+   [
+    "Weapons",
+    "Buying and pricing issues fixed"
+   ],
+   [
+    "Wardrobe",
+    "Owned clothes stop vanishing"
+   ],
+   [
+    "Ultimate Edition",
+    "Missing store items now show up"
+   ]
+  ]
+ },
+ {
+  "bg": "s60",
+  "k": "Wanted system",
+  "t": "Cops & heat",
+  "r": [
+   [
+    "Wanted level",
+    "No more stars with zero witnesses"
+   ],
+   [
+    "CCTV & alarms",
+    "Destroying them works properly"
+   ],
+   [
+    "Pay 'n' Spray",
+    "Available again, no getting kicked out"
+   ],
+   [
+    "Impound lots",
+    "Alarms go off when you break in"
+   ]
+  ]
+ },
+ {
+  "bg": "s31",
+  "k": "Activities & combat",
+  "t": "Gameplay fixes",
+  "r": [
+   [
+    "Stunt jumps",
+    "The all-jumps reward now unlocks"
+   ],
+   [
+    "Scuba",
+    "Oxygen bug fixed"
+   ],
+   [
+    "Custom guns",
+    "You can take them into missions"
+   ],
+   [
+    "Long shots",
+    "Long-range hits do damage again"
+   ]
+  ]
+ },
+ {
+  "bg": "s77",
+  "k": "Partner fixes",
+  "t": "Jason & Lucia",
+  "r": [
+   [
+    "Swaps",
+    "No more blocked swaps or dying on swap"
+   ],
+   [
+    "Handing guns",
+    "Passing weapons works properly"
+   ],
+   [
+    "Partner AI",
+    "Takes cover and fights back"
+   ],
+   [
+    "Lucia's clothes",
+    "Jason stops losing her bag"
+   ]
+  ]
+ },
+ {
+  "bg": "s37",
+  "k": "Bonus",
+  "t": "Weirdest fixes",
+  "r": [
+   [
+    "Sweaty forever",
+    "You stop sweating now"
+   ],
+   [
+    "Kayak NPCs",
+    "No more fleeing at crazy speeds"
+   ],
+   [
+    "Fish",
+    "No longer floating in the air"
+   ],
+   [
+    "Whistling",
+    "Enemies hear it again"
+   ]
+  ]
+ },
+ {
+  "bg": "s73",
+  "html": "<h1 class='it' style='font-size:130px'>Which fix<br>matters most<br><span class='p'>to you?</span></h1><div class='meta'>Tell us in the comments</div><div class='cta' style='font-size:38px'>Follow for more GTA 6 news,<br>clips &amp; updates</div><div class='meta' style='font-size:26px;color:#8a8f9c'>Source: Rockstar Games patch notes, 30 Nov 2026</div><img src='../brand/wordmark.png' style='width:470px;margin-top:30px'>"
+ }
+]
