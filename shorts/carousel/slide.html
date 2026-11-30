@@ -77,15 +77,15 @@ window.setup=(P,S,i,n)=>{
       <p>${S.sub}</p><div class="swipe it">${S.swipe} →</div></div>`;
   } else if(S.kind==='tips'){
     body=`<div id="pill" class="it">${P.series}</div><div id="count" class="it"><b>${String(i+1).padStart(2,'0')}</b> / ${String(n).padStart(2,'0')}</div>
-      <div id="tips">${S.tips.map(t=>`<div class="tip"><div class="head it"><span class="num">${String(t.n).padStart(2,'0')}</span><span class="ttl">${t.title}</span></div><div class="how">${fmt(t.how)}</div></div>`).join('')}</div>`;
+      <div id="tips">${S.head?`<div class="it st" style="font-size:30px;color:var(--g);-webkit-text-stroke:0">${S.head[0]}</div><div class="it st" style="font-size:72px;line-height:1;margin:-14px 0 4px">${S.head[1]}</div>`:''}${S.tips.map(t=>`<div class="tip"><div class="head it"><span class="num">${String(t.n).padStart(2,'0')}</span><span class="ttl">${t.title}</span></div><div class="how">${fmt(t.how)}</div></div>`).join('')}</div>`;
   } else {
     body=`<div id="pill" class="it">${P.series}</div><div id="count" class="it"><b>${String(i+1).padStart(2,'0')}</b> / ${String(n).padStart(2,'0')}</div>
       <div id="out"><h2 class="it st">${S.title.map(l=>l[1]?`<span>${l[0]}</span>`:l[0]).join('<br>')}</h2><div class="sub">${S.sub}</div>
-      <div id="grid">${P.slides.filter(x=>x.kind==='tips').flatMap(x=>x.tips).map(t=>`<div class="it"><b>${String(t.n).padStart(2,'0')}</b>${t.short||t.title}</div>`).join('')}</div>
+      ${S.nogrid?'':'<div id="grid">'}${S.nogrid?'':P.slides.filter(x=>x.kind==='tips').flatMap(x=>x.tips).map(t=>`<div class="it"><b>${String(t.n).padStart(2,'0')}</b>${t.short||t.title}</div>`).join('')}${S.nogrid?'':'</div>'}
       <div id="follow" class="it">${S.follow}</div></div>`;
   }
   $('root').innerHTML=prog+body+foot;
 };
 window.fit=()=>{ for(const d of document.querySelectorAll('.hl')){ d.style.display='table'; let fs=132; while(d.offsetWidth>960&&fs>70){fs-=2;d.style.fontSize=fs+'px';} } for(const el of document.querySelectorAll('.ttl')){ let fs=52; while(el.scrollWidth>el.clientWidth+1&&fs>36){fs-=2;el.style.fontSize=fs+'px';} }
-  const tips=document.getElementById('tips'); if(tips){ let fs=34; while(tips.getBoundingClientRect().top<200&&fs>26){fs-=1; tips.querySelectorAll('.how').forEach(h=>h.style.fontSize=fs+'px');} } };
+  const tips=document.getElementById('tips'); if(tips){ let fs=34; let pd=34; while(tips.getBoundingClientRect().top<175&&(fs>24||pd>16)){ if(pd>16){pd-=3; tips.style.gap=Math.max(12,pd-8)+'px'; tips.querySelectorAll('.tip').forEach(t=>t.style.padding=pd+'px 36px');} else {fs-=1; tips.querySelectorAll('.how').forEach(h=>h.style.fontSize=fs+'px');} } } };
 </script></body></html>

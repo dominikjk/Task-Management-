@@ -1,0 +1,296 @@
+{
+ "slug": "gta6-update-1003-v2",
+ "series": "GTA 6 · UPDATE 1.003",
+ "save": "SAVE FOR LATER",
+ "logo": "episodes/gta6-vs-gta5/logo.png",
+ "slides": [
+  {
+   "kind": "cover",
+   "bg": "media/rockstar_site/an-extended-look.0ijbsha5fo1te.jpg",
+   "pos": "50% 30%",
+   "kicker": "OUT NOW · PS5 + XBOX",
+   "title": [
+    [
+     "NEW UPDATE"
+    ],
+    [
+     "GTA 6",
+     1
+    ],
+    [
+     "PATCH 1.003"
+    ]
+   ],
+   "sub": "Update 1.003.000 · 30 November. Everything that changed.",
+   "swipe": "SWIPE FOR ALL FIXES"
+  },
+  {
+   "kind": "tips",
+   "bg": "media/rockstar_site/k4ak9okk485712.0cj_8hoskvfgy.jpg",
+   "pos": "50% 30%",
+   "head": [
+    "STORY & MISSIONS",
+    "STORY UNSTUCK"
+   ],
+   "tips": [
+    {
+     "n": 1,
+     "title": "ALL CHAPTERS",
+     "how": "A big batch of progress blockers fixed"
+    },
+    {
+     "n": 2,
+     "title": "SIDE MISSIONS",
+     "how": "Optional missions no longer get stuck"
+    },
+    {
+     "n": 3,
+     "title": "'CATERING TRUCK'",
+     "how": "Showing up twice? Reboot after updating"
+    },
+    {
+     "n": 4,
+     "title": "'MISSING TOURISTS'",
+     "how": "Character switching works again (Ch. 3)"
+    }
+   ]
+  },
+  {
+   "kind": "tips",
+   "bg": "media/rockstar_site/ULTIMATE_EDITION_GROTTI_CHEETAH_02.0rkrlsu_dg~ww.jpg",
+   "pos": "50% 30%",
+   "head": [
+    "STABILITY",
+    "FEWER CRASHES"
+   ],
+   "tips": [
+    {
+     "n": 1,
+     "title": "CRASHES",
+     "how": "A significant number of crashes fixed"
+    },
+    {
+     "n": 2,
+     "title": "BLACK SCREENS",
+     "how": "No more getting stuck on black"
+    },
+    {
+     "n": 3,
+     "title": "AUTOSAVE",
+     "how": "False 'unable to autosave' warning fixed"
+    },
+    {
+     "n": 4,
+     "title": "AUDIO",
+     "how": "Missing or out-of-sync audio fixed"
+    }
+   ]
+  },
+  {
+   "kind": "tips",
+   "bg": "media/rockstar_site/ULTIMATE_EDITION_SQUALO_01.0cim7hj58ypb1.jpg",
+   "pos": "50% 30%",
+   "head": [
+    "GLITCHES & BUGS",
+    "GLITCHES PATCHED"
+   ],
+   "tips": [
+    {
+     "n": 1,
+     "title": "XBOX QUICK RESUME",
+     "how": "Framerate bug fixed: the 60fps trick is gone"
+    },
+    {
+     "n": 2,
+     "title": "FIRST PERSON",
+     "how": "No longer stuck in it after using the phone"
+    },
+    {
+     "n": 3,
+     "title": "GPS",
+     "how": "No more early turn calls or wrong destinations"
+    },
+    {
+     "n": 4,
+     "title": "WEATHER",
+     "how": "No longer stuck or changing too fast"
+    }
+   ]
+  },
+  {
+   "kind": "tips",
+   "bg": "media/rockstar_site/ULTIMATE_EDITION_RIDEOUT_CUSTOMS_03.0_n4oqh5f_ar4.jpg",
+   "pos": "50% 30%",
+   "head": [
+    "YOUR CASH",
+    "MONEY & STORES"
+   ],
+   "tips": [
+    {
+     "n": 1,
+     "title": "BUCKME",
+     "how": "Blocked interest payments fixed"
+    },
+    {
+     "n": 2,
+     "title": "WEAPONS",
+     "how": "Buying and pricing issues fixed"
+    },
+    {
+     "n": 3,
+     "title": "WARDROBE",
+     "how": "Owned clothes stop vanishing"
+    },
+    {
+     "n": 4,
+     "title": "ULTIMATE EDITION",
+     "how": "Missing store items now show up"
+    }
+   ]
+  },
+  {
+   "kind": "tips",
+   "bg": "media/rockstar_site/VINTAGE_VICE_CITY_PACK_01.05zaof7o1uz.3.jpg",
+   "pos": "50% 30%",
+   "head": [
+    "WANTED SYSTEM",
+    "COPS & HEAT"
+   ],
+   "tips": [
+    {
+     "n": 1,
+     "title": "WANTED LEVEL",
+     "how": "No more stars with zero witnesses"
+    },
+    {
+     "n": 2,
+     "title": "CCTV & ALARMS",
+     "how": "Destroying them works properly"
+    },
+    {
+     "n": 3,
+     "title": "PAY 'N' SPRAY",
+     "how": "Available again, no getting kicked out"
+    },
+    {
+     "n": 4,
+     "title": "IMPOUND LOTS",
+     "how": "Alarms go off when you break in"
+    }
+   ]
+  },
+  {
+   "kind": "tips",
+   "bg": "media/rockstar_site/ULTIMATE_EDITION_SAFEHOUSE_VEHICLES_03.0c9.qtpdi.tf..jpg",
+   "pos": "50% 30%",
+   "head": [
+    "ACTIVITIES & COMBAT",
+    "GAMEPLAY FIXES"
+   ],
+   "tips": [
+    {
+     "n": 1,
+     "title": "STUNT JUMPS",
+     "how": "The all-jumps reward now unlocks"
+    },
+    {
+     "n": 2,
+     "title": "SCUBA",
+     "how": "Oxygen bug fixed"
+    },
+    {
+     "n": 3,
+     "title": "CUSTOM GUNS",
+     "how": "You can take them into missions"
+    },
+    {
+     "n": 4,
+     "title": "LONG SHOTS",
+     "how": "Long-range hits do damage again"
+    }
+   ]
+  },
+  {
+   "kind": "tips",
+   "bg": "media/rockstar_site/pre-load.0h87nx-881hca.jpg",
+   "pos": "50% 30%",
+   "head": [
+    "PARTNER FIXES",
+    "JASON & LUCIA"
+   ],
+   "tips": [
+    {
+     "n": 1,
+     "title": "SWAPS",
+     "how": "No more blocked swaps or dying on swap"
+    },
+    {
+     "n": 2,
+     "title": "HANDING GUNS",
+     "how": "Passing weapons works properly"
+    },
+    {
+     "n": 3,
+     "title": "PARTNER AI",
+     "how": "Takes cover and fights back"
+    },
+    {
+     "n": 4,
+     "title": "LUCIA'S CLOTHES",
+     "how": "Jason stops losing her bag"
+    }
+   ]
+  },
+  {
+   "kind": "tips",
+   "bg": "media/rockstar_site/ULTIMATE_EDITION_SQUALO_03.0quncwrsw97j1.jpg",
+   "pos": "50% 30%",
+   "head": [
+    "BONUS",
+    "WEIRDEST FIXES"
+   ],
+   "tips": [
+    {
+     "n": 1,
+     "title": "SWEATY FOREVER",
+     "how": "You stop sweating now"
+    },
+    {
+     "n": 2,
+     "title": "KAYAK NPCS",
+     "how": "No more fleeing at crazy speeds"
+    },
+    {
+     "n": 3,
+     "title": "FISH",
+     "how": "No longer floating in the air"
+    },
+    {
+     "n": 4,
+     "title": "WHISTLING",
+     "how": "Enemies hear it again"
+    }
+   ]
+  },
+  {
+   "kind": "outro",
+   "bg": "media/rockstar_site/desktop.00.5pzu2sm-z4.jpg",
+   "pos": "50% 50%",
+   "nogrid": 1,
+   "title": [
+    [
+     "WHICH FIX"
+    ],
+    [
+     "MATTERS MOST",
+     1
+    ],
+    [
+     "TO YOU?"
+    ]
+   ],
+   "sub": "Tell us in the comments 👇<br><br><span style='font-size:26px;color:#9aa0ad'>Source: Rockstar Games patch notes, 30 Nov 2026</span>",
+   "follow": "Follow <span>@6ixstarheat</span> for more GTA 6"
+  }
+ ]
+}
